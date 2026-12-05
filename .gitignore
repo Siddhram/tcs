@@ -1,0 +1,6 @@
+# Virtual environments
+venv/
+**/venv/
+
+# Challenge 3
+challenge3/
